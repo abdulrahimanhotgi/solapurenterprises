@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://solapurenterprises-five.vercel.app/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/a.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/aa.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/aaa.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/aaaa.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/forntview.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/garage.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/jcb.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/owner.png</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/shop.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/sideview.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/team.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/team1.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/team2.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/team3.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/team4.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool10.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool11.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool12.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool13.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool2.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool3.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool4.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool5.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool7.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool8.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/tool9.jpeg</image:loc></image:image>
+    <image:image><image:loc>https://solapurenterprises-five.vercel.app/assest/image/warehouse.jpeg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/forntview.jpeg</video:thumbnail_loc>
+      <video:title>Shop — JCB Solapur Enterprises</video:title>
+      <video:description>Walk-through of the Solapur Enterprises JCB spare parts shop in Vasant Vihar, Solapur.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/shop.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/warehouse.jpeg</video:thumbnail_loc>
+      <video:title>Parts — JCB Solapur Enterprises</video:title>
+      <video:description>Genuine JCB spare parts stock at Solapur Enterprises, Solapur.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/shop2.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/team1.jpeg</video:thumbnail_loc>
+      <video:title>Team — JCB Solapur Enterprises</video:title>
+      <video:description>The Solapur Enterprises JCB workshop team at work.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/team1.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/garage.jpeg</video:thumbnail_loc>
+      <video:title>Repair — JCB Solapur Enterprises</video:title>
+      <video:description>JCB repair work in the Solapur Enterprises garage.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work0.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/jcb.jpeg</video:thumbnail_loc>
+      <video:title>3DX — JCB Solapur Enterprises</video:title>
+      <video:description>JCB 3DX repair and servicing at Solapur Enterprises.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work1.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/tool.jpeg</video:thumbnail_loc>
+      <video:title>Hydraulics — JCB Solapur Enterprises</video:title>
+      <video:description>JCB hydraulics repair at Solapur Enterprises, Solapur.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work2.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/tool4.jpeg</video:thumbnail_loc>
+      <video:title>Gearbox — JCB Solapur Enterprises</video:title>
+      <video:description>JCB transmission and gearbox repair at Solapur Enterprises.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work3.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/tool5.jpeg</video:thumbnail_loc>
+      <video:title>Engine — JCB Solapur Enterprises</video:title>
+      <video:description>JCB engine overhaul and fuel injection service at Solapur Enterprises.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work4.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/sideview.jpeg</video:thumbnail_loc>
+      <video:title>Workshop — JCB Solapur Enterprises</video:title>
+      <video:description>Inside the Solapur Enterprises JCB workshop.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work5.mp4</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://solapurenterprises-five.vercel.app/assest/image/shop.jpeg</video:thumbnail_loc>
+      <video:title>Service — JCB Solapur Enterprises</video:title>
+      <video:description>JCB service and maintenance at Solapur Enterprises, Solapur.</video:description>
+      <video:content_loc>https://solapurenterprises-five.vercel.app/assest/video/work6.mp4</video:content_loc>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://solapurenterprises-five.vercel.app/sitemap.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

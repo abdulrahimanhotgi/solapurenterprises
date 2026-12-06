@@ -1,0 +1,10 @@
+/* Self-hosted fonts (no Google dependency, works offline) */
+@font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url(/assest/vendor/fonts/bebas-neue-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:500;font-display:swap;src:url(/assest/vendor/fonts/barlow-condensed-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/assest/vendor/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/assest/vendor/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(/assest/vendor/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:900;font-display:swap;src:url(/assest/vendor/fonts/barlow-condensed-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/assest/vendor/fonts/inter-latin-wght-normal.woff2) format('woff2-variations'),url(/assest/vendor/fonts/inter-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:100 800;font-display:swap;src:url(/assest/vendor/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2-variations'),url(/assest/vendor/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Devanagari';font-style:normal;font-weight:100 900;font-display:swap;unicode-range:U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+25CC,U+A830-A839,U+A8E0-A8FF;src:url(/assest/vendor/fonts/noto-sans-devanagari-devanagari-wght-normal.woff2) format('woff2-variations'),url(/assest/vendor/fonts/noto-sans-devanagari-devanagari-wght-normal.woff2) format('woff2')}
